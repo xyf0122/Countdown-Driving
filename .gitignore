@@ -1,0 +1,35 @@
+# Recomputed tables and local Python environments
+/results/
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.DS_Store
+.env*
+.ipynb_checkpoints/
+
+# Keep working files and private inputs outside version control
+*.csv
+*.csv.gz
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.ipynb
+*.pkl
+*.rds
+*.scn
+*.sav
+*.zip
+*.nc
+/private/
+/restricted/
+!/data/trajectories.csv
+!/expected/entry_counts.csv
+!/expected/entry_order.csv
+!/expected/event_timing.csv
+!/expected/extra_delay.csv
+!/expected/sensitivity.csv
+!/expected/summaries.csv
+!/expected/table_vi.csv

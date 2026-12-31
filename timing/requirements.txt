@@ -1,0 +1,6 @@
+# Optional timing analysis, CPython 3.11 or 3.12
+pymc==5.25.1
+pytensor==2.31.7
+arviz==0.22.0
+numpy==2.2.6
+scipy==1.15.3

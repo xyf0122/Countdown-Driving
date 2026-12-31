@@ -1,0 +1,5 @@
+rule,approaches,events,event_pre,event_post,confirm_pre,confirm_post,no_event
+P,32,31,31,0,29,2,1
+R7,32,32,32,0,30,2,0
+D075,32,32,32,0,30,2,0
+M8,32,31,31,0,28,3,1
